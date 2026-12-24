@@ -9,7 +9,7 @@
 | **喫茶 雨音（Kissa Amane）** | 3D 咖啡馆场景 | [查看说明与展示图](kissa-amane/README.md) | [下载 kissa-v0.5.1.1](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.1.1) | `F6` 切房间 / `F7` 切窗景 |
 | **Mafuyu for Chill** | 真冬角色换模 | [查看说明](mafuyu-character/README.md) | [下载 v1.0.0](https://github.com/Musdkar/MafuyuForChill/releases/tag/v1.0.0) | `F8` 打开角色面板 |
 
-> **通用前置**：[BepInEx 5.4.23.6（Windows x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)（已安装过 BepInEx 5 的玩家无需重复安装）
+> **通用前置**：[BepInEx 5.4.23.6（Windows x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)（首次安装需先启动游戏一次，将 `BepInEx\config\BepInEx.cfg` 中的 `HideManagerGameObject` 改为 `true`）
 
 ---
 
