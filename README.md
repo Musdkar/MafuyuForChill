@@ -6,7 +6,7 @@
 
 | Mod | 类型 | 独立说明页 | 独立下载包（Release） | 快捷键 |
 | --- | --- | --- | --- | --- |
-| **喫茶 雨音（Kissa Amane）** | 3D 咖啡馆场景 | [查看说明与展示图](kissa-amane/README.md) | [下载 kissa-v0.5.0](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.0) | `F6` 切房间 / `F7` 切窗景 |
+| **喫茶 雨音（Kissa Amane）** | 3D 咖啡馆场景 | [查看说明与展示图](kissa-amane/README.md) | [下载 kissa-v0.5.1.1](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.1.1) | `F6` 切房间 / `F7` 切窗景 |
 | **Mafuyu for Chill** | 真冬角色换模 | [查看说明](mafuyu-character/README.md) | [下载 v1.0.0](https://github.com/Musdkar/MafuyuForChill/releases/tag/v1.0.0) | `F8` 打开角色面板 |
 
 > **通用前置**：[BepInEx 5.4.23.6（Windows x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)（已安装过 BepInEx 5 的玩家无需重复安装）
@@ -14,6 +14,8 @@
 ---
 
 ## 快速预览
+
+**咖啡馆更新 · v0.5.1.1**　真冬在店里打字时会略微垂眼看向笔记本。切回原房间、看书或休息时恢复原有视线。已经装过真冬的玩家只需更新咖啡馆。
 
 - **喫茶 雨音（Kissa Amane）**：把书桌专注视角切换为日式喫茶店，完整适配游戏原生昼夜天空与 29 种窗外环境（樱花、下雪、大雨、极光、深海、温泉、新绿等），带 4 套独立烘焙昼夜室内光影，支持 `F7` 一键切换原版环境窗景与内置雨夜町屋街景。原版角色与自定义模型均可直接使用。→ [进入 喫茶 雨音 说明页](kissa-amane/README.md)
 - **Mafuyu for Chill**：真冬白发 / 原色 VRM 换模插件，含表情、手部与耳机适配。→ [进入 Mafuyu for Chill 说明页](mafuyu-character/README.md)

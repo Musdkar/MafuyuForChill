@@ -2,10 +2,16 @@
 
 《放松时光：与你共享 Lo-Fi 故事》非官方 3D 场景插件，适用于 Windows x64。本 Mod 与真冬角色包**完全独立**，原版角色（聪音）及其他自定义模型均可直接使用。
 
-- **独立下载**：[下载 Kissa Amane v0.5.0](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.0)
+- **独立下载**：[下载 Kissa Amane v0.5.1.1](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.1.1)
 - **前置要求**：[BepInEx 5.4.23.6（Windows x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6)
 
 ---
+
+## v0.5.1.1 更新 · 真冬的视线
+
+在咖啡馆使用笔记本打字时，真冬会根据屏幕位置略微垂眼，眨眼时调整会减弱。按 F6 回到原房间，或者切换到看书、休息等动作时，视线恢复原样。两种窗景均支持这项调整。聪音的动作保持不变。
+
+搭配 [Mafuyu for Chill](../mafuyu-character/README.md) 的白发版或原色版即可生效，无需重新下载角色或修改预设。咖啡馆仍可独立使用。
 
 ## 核心特性
 
@@ -49,8 +55,12 @@
 
 ## 安装与配置
 
+**从 v0.5.0 升级**　退出游戏。如果原有模型和四张贴图齐全，解压新版后只需替换 `BepInEx/plugins/KissaAmane/KissaAmane.dll`。从更早版本升级时，请先把原来的 `KissaAmane` 文件夹移到游戏目录外备份，再完整安装。
+
+**首次安装**
+
 1. 先安装 [BepInEx 5.4.23.6（x64）](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.6) 到游戏根目录（已安装过可跳过）。
-2. 下载 [KissaAmane-v0.5.0.zip](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.0) 并解压，阅读其中的「安装说明.txt」。
+2. 在[发布页](https://github.com/Musdkar/MafuyuForChill/releases/tag/kissa-v0.5.1.1)的 **Assets** 中下载 `KissaAmane-v0.5.1.1.zip`，解压后打开 `KissaAmane-v0.5.1.1` 文件夹，阅读「安装说明.txt」。
 3. 退出游戏，将解压后的 `BepInEx` 文件夹复制到游戏根目录（`Chill With You.exe` 所在文件夹）合并即可。
 4. 启动一次游戏后自动生成配置文件 `BepInEx/config/local.chillwithyou.kissa.cfg`（退出游戏后可编辑）：
    - `Enabled = true`：默认是否开启咖啡馆
@@ -58,7 +68,9 @@
    - `StreetMode = false`：是否默认开启内置雨夜町屋街景
    - `StreetToggle = F7`：切换原版环境窗景 / 内置雨夜街景的快捷键
    - `Rain = true`：内置雨夜街景模式下是否开启雨丝动画
-5. **卸载**：退出游戏，删除 `BepInEx/plugins/KissaAmane` 文件夹即可，不影响存档。
+5. 回到书桌，按 `F6` 切换房间，进店后按 `F7` 切换窗景。想确认版本，可在 `BepInEx/LogOutput.log` 中搜索 `Kissa Amane 0.5.1.1`。
+
+**卸载**　退出游戏，将 `BepInEx/plugins/KissaAmane` 文件夹移出游戏目录即可。
 
 ---
 
